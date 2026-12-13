@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 76" width="1200" height="228" role="img" aria-labelledby="title" shape-rendering="crispEdges">
+  <title id="title">ReFeel · Coastal Observatory</title>
+  <style>
+    /* GitHub 的浅色和深色模式分别展示清晨与夜景。 */
+    svg {
+      --sky:#88bdea; --haze:#c1e1f4; --edge:#ffe3bf; --cloud:#fff5da;
+      --far:#9ebfda; --mid:#729ac2; --coast:#476c9f; --trees:#2a527a;
+      --water:#78b4d9; --wave:#b5def2; --ripple:#568cc0; --foam:#fff6db;
+      --sun:#fff9dc; --light:#fff1bf; --rim:#4884b5; --pine:#1d395c;
+      --house:#315579; --wall:#5286ac; --roof:#427eb5; --dome:#e7f6f9; --steel:#99c9e5;
+      --ink:#122d53; --word:#122d53; --accent:#087891; --star:#e2faff;
+    }
+    .night { display:none }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --sky:#09132b; --haze:#142c57; --edge:#527ebc; --cloud:#3968a4;
+        --far:#2c518b; --mid:#1d396b; --coast:#11284c; --trees:#0c203d;
+        --water:#245189; --wave:#447eb9; --ripple:#183865; --foam:#9ce5fc;
+        --sun:#ebfcff; --light:#ffce85; --rim:#426ba1; --pine:#091529;
+        --house:#173258; --wall:#284e80; --roof:#274f89; --dome:#96d6fa; --steel:#4b8ac4;
+        --ink:#070f21; --word:#ebf8ff; --accent:#68e4ee; --star:#b4e5ff;
+      }
+      .night { display:inline }
+      .day { display:none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .spark { animation: glow 5s steps(4,end) infinite }
+      .late { animation-delay:-2.5s }
+      @keyframes glow { 0%,100% { opacity:1 } 50% { opacity:.38 } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="var(--sky)"/>
+      <stop offset=".58" stop-color="var(--haze)"/>
+      <stop offset="1" stop-color="var(--edge)"/>
+    </linearGradient>
+    <linearGradient id="bay" x2="0" y2="1">
+      <stop stop-color="var(--wave)"/>
+      <stop offset=".27" stop-color="var(--water)"/>
+      <stop offset="1" stop-color="var(--ripple)"/>
+    </linearGradient>
+    <path id="pin" d="M0-2h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/>
+    <path id="fir" d="M0 0v-4h-5v-1h1v-2h1v-1h1v-1h-2v-1h1v-2h1v-1h1v-1h-2v-1h1v-2h1v-2h1v-4h1v4h1v2h1v2h1v1h-2v1h1v2h1v1h1v1h-2v1h1v1h1v2h1v1h-5v4z"/>
+    <path id="small" d="M0 0v-2h-3v-1h1v-2h1v-1h-1v-2h1v-2h1v-3h1v3h1v2h1v2h-1v1h1v2h1v1h-3v2z"/>
+    <path id="R" fill-rule="evenodd" d="M0 0h5v1h1v4h-1v1H4v1h1v1h1v1H4V8H3V7H2v2H0zM2 2v2h2V2z"/>
+    <path id="e" fill-rule="evenodd" d="M1 2h4v1h1v3H2v1h3v1h1v1H1V8H0V3h1zM2 4v1h2V4z"/>
+    <path id="F" d="M0 0h6v2H2v2h3v2H2v3H0z"/>
+    <path id="l" d="M0 0h2v7h1v2H1V8H0z"/>
+    <g id="name">
+      <use xlink:href="#R"/><use xlink:href="#e" x="7"/><use xlink:href="#F" x="14"/>
+      <use xlink:href="#e" x="21"/><use xlink:href="#e" x="28"/><use xlink:href="#l" x="35"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v54H0z"/>
+  <g fill="var(--cloud)">
+    <path opacity=".6" d="M0 20h13v-2h5v-1h4v-3h10v2h4v2h3v1h7v2h-4v1H0zM39 24h15v1H39zM0 27h23v1H0zM146 13h24v1h-24zM157 11h8V9h3V8h6v2h5v2h-22zM350 17h11v-2h7v-2h4v-3h3V8h11v2h6v3h8v6h-50zM381 22h19v1h-19z"/>
+    <path opacity=".75" d="M192 40h9v-1h6v-2h4v-1h6v2h5v1h12v2h-42zM229 36h9v1h-9zM257 38h9v-2h6v-1h8v1h3v2h16v1h-42zM48 44h18v1H48zM122 46h12v-1h9v-1h6v1h4v1h17v1h-48z"/>
+  </g>
+  <g fill="var(--sun)">
+    <path opacity=".12" d="M271 6h11v2h4v3h3v4h2v11h-2v4h-3v3h-4v2h-11v-2h-4v-3h-3v-4h-2V15h2v-4h3V8h4z"/>
+    <path d="M273 11h7v1h3v2h2v3h1v7h-1v3h-2v2h-3v1h-7v-1h-3v-2h-2v-3h-1v-7h1v-3h2v-2h3z"/>
+  </g>
+  <g class="day" fill="var(--coast)">
+    <path d="M224 22h2v1h2v1h1v-1h2v-1h2v1h-2v1h-1v1h-3v-1h-1v-1h-2zM237 16h2v1h1v-1h2v1h-1v1h-3v-1h-1zM246 26h3v1h2v-1h2v-1h2v1h-2v1h-1v1h-4v-1h-2z"/>
+  </g>
+  <g class="night" fill="var(--star)">
+    <path fill="var(--steel)" opacity=".35" d="M279 13h2v2h-2zM282 17h2v3h-2zM270 23h2v1h-2zM274 26h3v2h-3z"/>
+    <path fill="none" stroke="var(--steel)" stroke-width=".46" opacity=".65" shape-rendering="geometricPrecision" d="M192 17L207 10L225 19L213 29L192 17M207 10L213 29M225 19L244 11L252 24L225 19M213 29L252 24"/>
+    <g class="spark"><use xlink:href="#pin" x="192" y="17"/><use xlink:href="#pin" x="225" y="19"/><use xlink:href="#pin" x="252" y="24"/><use xlink:href="#pin" x="62" y="12"/><use xlink:href="#pin" x="370" y="23"/></g>
+    <path fill="var(--accent)" d="M206 9h2v2h-2zM212 28h2v2h-2zM243 10h2v2h-2z"/>
+    <g class="spark late"><use xlink:href="#pin" x="305" y="9"/><use xlink:href="#pin" x="128" y="9"/><use xlink:href="#pin" x="39" y="31"/><use xlink:href="#pin" x="343" y="16"/></g>
+    <path opacity=".75" d="M5 9h1v1H5zM16 5h1v1h-1zM28 11h1v1h-1zM44 7h1v1h-1zM49 15h1v1h-1zM78 5h1v1h-1zM91 14h1v1h-1zM103 9h1v1h-1zM116 5h1v1h-1zM139 15h1v1h-1zM153 4h1v1h-1zM180 24h1v1h-1zM175 14h1v1h-1zM200 6h1v1h-1zM205 21h1v1h-1zM228 8h1v1h-1zM234 28h1v1h-1zM261 7h1v1h-1zM296 24h1v1h-1zM321 14h1v1h-1zM339 6h1v1h-1zM356 12h1v1h-1zM364 5h1v1h-1zM389 28h1v1h-1zM248 32h1v1h-1z"/>
+  </g>
+  <use xlink:href="#name" transform="translate(61 17) scale(2.6)" fill="var(--word)"/>
+  <path fill="var(--accent)" d="M164 37h10v4h-10z" class="spark late"/>
+  <!-- 远山和海湾。水平像素线表现水面反光。 -->
+  <path fill="var(--far)" d="M0 35h13v-2h8v2h5v3h8v2h4v2h10v2h4v4h11v2h10v2h15v-2h7v-1h8v-1h16v2h16v1h15v-1h13v-2h8v-2h11v-2h4v-2h4v-2h5v2h4v1h5v3h8v2h11v1h8v1h10v-2h5v-1h6v-1h12v2h4v2h17v-3h8v-3h5v-2h4v-1h10v-4h10v-2h16v3h21v-3h7v-3h12v-2h9v-3h13v27H0z"/>
+  <path fill="var(--mid)" d="M0 30h6v3h9v5h6v4h13v3h7v1h5v2h8v2h7v1h16v2h34v1h5v-1h14v-2h15v1h13v-1h14v-1h5v-1h10v-1h7v-2h8v1h4v1h6v2h7v1h8v-1h7v1h6v1h6v1h18v2h-54v3H0zM277 54v-1h9v-2h9v-1h8v-2h4v-3h6v-1h7v-5h28v2h7v-3h11v-2h11v-2h8v-3h5v-1h10v27H277z"/>
+  <path fill="url(#bay)" d="M0 54h400v22H0z"/>
+  <path fill="var(--wave)" d="M127 56h17v1h-17zM181 58h21v1h-21zM211 56h10v1h-10zM240 57h21v1h-21zM144 61h7v1h-7zM187 63h12v1h-12zM205 62h7v1h-7zM233 60h11v1h-11zM252 64h10v1h-10zM150 69h27v1h-27zM195 71h10v1h-10zM207 66h14v1h-14zM228 74h6v1h-6zM169 64h5v1h-5zM191 68h7v1h-7zM159 58h12v1h-12zM244 62h4v1h-4z"/>
+  <path fill="var(--ripple)" d="M108 60h21v1h-21zM126 64h27v1h-27zM166 61h14v1h-14zM188 66h20v1h-20zM212 59h15v1h-15zM242 59h8v1h-8zM218 68h18v1h-18zM231 65h16v1h-16zM175 72h13v1h-13zM165 67h16v1h-16zM231 70h24v1h-24z"/>
+  <g fill="var(--foam)">
+    <path d="M270 54h13v1h-13zM268 56h11v1h-11zM271 58h14v1h-14zM262 60h17v1h-17zM272 62h6v1h-6zM256 66h9v1h-9z"/>
+    <path class="spark" d="M261 56h5v1h-5zM280 55h8v1h-8zM271 57h6v1h-6zM259 59h6v1h-6zM280 60h7v1h-7zM263 63h9v1h-9zM267 64h4v1h-4zM253 69h4v1h-4zM182 63h3v1h-3zM223 57h4v1h-4z"/>
+  </g>
+  <path fill="var(--coast)" d="M0 34h13v5h5v3h7v1h5v4h8v1h7v2h9v2h11v2h9v1h19v1h9v1h18v1h16v1h-16v2H0zM400 32h-10v3h-7v2h-4v3h-7v2h-8v4h-9v3h-13v4h-19v2h-20v1h-12v1h-9v1h118z"/>
+  <g fill="var(--trees)">
+    <use xlink:href="#small" x="390" y="43"/><use xlink:href="#small" x="385" y="46"/><use xlink:href="#small" x="378" y="49"/><use xlink:href="#small" x="374" y="48"/><use xlink:href="#small" x="370" y="51"/><use xlink:href="#small" x="366" y="49"/><use xlink:href="#fir" x="397" y="45"/>
+    <path d="M400 40h-13v3h-8v2h-9v3h-16v3h-6v2h-39v2h-9v3h-7v2h-15v1h-6v1h128z"/>
+    <use xlink:href="#small" x="33" y="52"/><use xlink:href="#small" x="40" y="54"/><use xlink:href="#small" x="51" y="58"/>
+    <path d="M0 45h43v6h6v3h10v3h21v1h7v1h8v1h14v1h7v2H0z"/>
+  </g>
+  <path class="night" fill="var(--light)" d="M49 50h1v1h-1zM54 51h2v1h-2zM67 54h1v1h-1zM70 55h2v1h-2zM84 56h1v1h-1zM93 56h2v1h-2zM102 57h1v1h-1zM111 57h2v1h-2zM301 55h1v1h-1zM306 54h1v1h-1z"/>
+  <!-- 天文台、望远镜和通向海岸的坡道。 -->
+  <g transform="translate(321 21)">
+    <path fill="var(--ink)" d="M-5 39V24h2v-4h2v-4h2v-3h3v-2h3V9h11v2h4v2h2v3h2v4h2v4h2v15z"/>
+    <path fill="var(--wall)" d="M-3 27h30v11H-3z"/>
+    <path fill="var(--house)" d="M11 27h16v11H11z"/>
+    <path fill="var(--roof)" d="M-1 23v-3h2v-4h2v-2h3v-2h3v-1h8v1h4v2h2v3h2v4h1v2z"/>
+    <path fill="var(--steel)" d="M0 23v-4h2v-3h2v-2h3v-2h10v2h2v3h1v3h1v3z"/>
+    <path fill="var(--dome)" d="M0 23v-3h1v-3h2v-3h3v-2h3v-1h7v1h-3v2h-3v2H8v3H7v4z"/>
+    <path fill="var(--ink)" d="M7 23v-5h2v-3h2v-2h2v-2h5v2h-2v3h-2v3h-1v4z"/>
+    <path fill="var(--rim)" d="M-4 24h33v1H-4zM-3 27h1v10h-1z"/>
+    <path fill="var(--dome)" d="M-4 24h16v1H-4z"/>
+    <path fill="var(--ink)" d="M0 29h6v6H0zM9 29h6v6H9zM18 29h6v9h-6z"/>
+    <path fill="var(--light)" d="M1 30h2v4H1zM4 30h1v4H4zM10 30h2v4h-2zM13 30h1v4h-1zM19 30h4v2h-4z"/>
+    <path fill="var(--ink)" d="M-10 8h2V6h2V4h2V2h3v2h3v2h3v2h3v2h3v2h3v5h-2v2H9v-1H6v-2H3v-2H0v-2h-4v-1h-3v-1h-3z"/>
+    <path fill="var(--steel)" d="M-5 8h1V6h2V4h1v1h2v2h3v2h3v2h3v2h2v2H9v-1H6v-2H3v-1H0V9h-3V8z"/>
+    <path fill="var(--dome)" d="M-5 7h1V5h2V4h1v2h-2v2h-2zM0 6h2v1h2v1h2v1H3V8H1V7H0z"/>
+    <path fill="var(--accent)" d="M-9 8h1V6h2V4h1v2h-1v2h-1v1h-2z"/>
+  </g>
+  <path fill="var(--ink)" d="M296 59v-3h5v-1h4v-1h5v2h-4v1h-4v2zM313 57V46h1v11zM308 48h9v1h-9zM355 57V44h1v13zM352 45h7v1h-7z"/>
+  <path fill="var(--light)" class="spark" d="M313 45h1v1h-1zM355 43h1v1h-1z"/>
+  <g fill="var(--pine)">
+    <use xlink:href="#fir" x="371" y="55"/><use xlink:href="#small" x="361" y="54"/>
+    <use xlink:href="#fir" x="381" y="51"/><use xlink:href="#fir" x="389" y="54"/>
+    <path d="M400 47h-14v2h-11v3h-14v3h-9v3h-46v1h-13v3h-12v2h-9v2h-7v3h-19v3h-10v4h164z"/>
+    <use xlink:href="#fir" x="26" y="53"/><use xlink:href="#fir" x="18" y="45"/><use xlink:href="#small" x="56" y="62"/><use xlink:href="#fir" x="10" y="47"/>
+    <path d="M0 40h18v5h7v3h9v4h3v3h10v1h5v3h7v1h21v2h16v1h20v2h9v2h17v1h8v2h9v2h9v2h8v2H0z"/>
+  </g>
+  <path fill="var(--rim)" d="M302 58h50v1h-50zM319 60h14v1h-14zM328 62h11v1h-11zM313 64h23v1h-23zM297 66h22v1h-22zM284 67h16v1h-16zM273 69h18v1h-18zM271 71h8v1h-8zM253 73h20v1h-20z"/>
+  <g fill="var(--ink)">
+    <use xlink:href="#fir" transform="translate(398 57) scale(1.85)"/>
+    <use xlink:href="#fir" transform="translate(385 61) scale(1.45)"/>
+    <use xlink:href="#fir" x="376" y="62"/><use xlink:href="#small" x="367" y="62"/>
+    <use xlink:href="#fir" transform="translate(4 54) scale(1.97)"/>
+    <use xlink:href="#fir" transform="translate(18 61) scale(1.31)"/>
+    <use xlink:href="#fir" x="31" y="63"/><use xlink:href="#small" x="42" y="62"/>
+    <path d="M0 49h14v5h9v2h12v3h9v2h4v1h13v2h19v1h20v3h11v2h12v1h6v2h17v2h5v1H0zM400 51h-10v1h-4v4h-9v2h-8v2h-8v2h-18v2h-4v1h-9v2h-6v1h-15v3h-11v2h-16v3h118z"/>
+    <path d="M54 65V53h2v12zM66 65V55h2v10zM49 54h23v1H49zM49 59h24v1H49z"/>
+    <!-- 面朝海湾的小猫。 -->
+    <path d="M77 66v-4h1v-2h1v-2h-1v-6h1v1h1v1h3v-1h1v-1h1v6h-1v2h1v2h1v2h3v-1h1v-3h2v4h-1v1h-2v1z"/>
+  </g>
+  <path fill="var(--steel)" d="M48 53h20v1H48zM79 53h1v1h-1zM84 52h1v1h-1zM83 58h1v2h-1zM84 60h1v1h-1zM89 63h1v1h-1z"/>
+  <path fill="var(--wall)" d="M24 64h4v1h-4zM37 67h7v1h-7zM67 66h8v1h-8zM72 71h4v1h-4zM99 69h6v1h-6zM114 72h5v1h-5zM356 67h8v1h-8zM372 64h4v1h-4zM342 72h7v1h-7zM321 71h6v1h-6z"/>
+</svg>
