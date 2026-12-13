@@ -1,11 +1,18 @@
 ![ReFeel — a pixel observatory overlooking the sea](./refeel.svg)
 
-<p align="center">
-  I’m <strong>ReFeel</strong>, a graduate student at China Agricultural University.<br>
-  Computer vision &nbsp;·&nbsp; Deep learning &nbsp;·&nbsp; Bioinformatics
-</p>
+<picture>
+  <source media="(max-width: 720px) and (prefers-reduced-motion: no-preference)" srcset="./intro/en-small.svg#play">
+  <source media="(max-width: 720px)" srcset="./intro/en-small.svg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./intro/en.svg#play">
+  <img width="100%" src="./intro/en.svg" alt="I’m ReFeel, a graduate student at China Agricultural University. Computer vision · Deep learning · Bioinformatics">
+</picture>
 
-<p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a></p>
+<p align="center">
+  <a href="https://github.com/Openmyeyesxz/Image-Renamd_By_AI-OCR_app">Tagtool</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Openmyeyesxz/Image-Renamd_By_AI-OCR">AI-OCR</a>
+  &nbsp;&nbsp; | &nbsp;&nbsp;
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
+</p>
 
 ## Research interests
 
@@ -32,4 +39,9 @@ YOLO locates labels. A vision model reads sample IDs for batch renaming, and a C
 
 ---
 
-[![Daily contributions over the past year](https://raw.githubusercontent.com/Openmyeyesxz/Openmyeyesxz/activity/activity.svg)](https://raw.githubusercontent.com/Openmyeyesxz/Openmyeyesxz/activity/activity.svg)
+<a href="https://raw.githubusercontent.com/Openmyeyesxz/Openmyeyesxz/activity/activity.svg">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Openmyeyesxz/Openmyeyesxz/activity/activity.svg#play">
+    <img src="https://raw.githubusercontent.com/Openmyeyesxz/Openmyeyesxz/activity/activity.svg" alt="Daily contributions over the past year">
+  </picture>
+</a>

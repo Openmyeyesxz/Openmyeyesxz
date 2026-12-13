@@ -73,7 +73,7 @@
     <path opacity=".75" d="M5 9h1v1H5zM16 5h1v1h-1zM28 11h1v1h-1zM44 7h1v1h-1zM49 15h1v1h-1zM78 5h1v1h-1zM91 14h1v1h-1zM103 9h1v1h-1zM116 5h1v1h-1zM139 15h1v1h-1zM153 4h1v1h-1zM180 24h1v1h-1zM175 14h1v1h-1zM200 6h1v1h-1zM205 21h1v1h-1zM228 8h1v1h-1zM234 28h1v1h-1zM261 7h1v1h-1zM296 24h1v1h-1zM321 14h1v1h-1zM339 6h1v1h-1zM356 12h1v1h-1zM364 5h1v1h-1zM389 28h1v1h-1zM248 32h1v1h-1z"/>
   </g>
   <use xlink:href="#name" transform="translate(61 17) scale(2.6)" fill="var(--word)"/>
-  <path fill="var(--accent)" d="M164 37h10v4h-10z" class="spark late"/>
+  <path fill="var(--accent)" d="M164 37h10v4h-10z"/>
   <!-- 远山和海湾。水平像素线表现水面反光。 -->
   <path fill="var(--far)" d="M0 35h13v-2h8v2h5v3h8v2h4v2h10v2h4v4h11v2h10v2h15v-2h7v-1h8v-1h16v2h16v1h15v-1h13v-2h8v-2h11v-2h4v-2h4v-2h5v2h4v1h5v3h8v2h11v1h8v1h10v-2h5v-1h6v-1h12v2h4v2h17v-3h8v-3h5v-2h4v-1h10v-4h10v-2h16v3h21v-3h7v-3h12v-2h9v-3h13v27H0z"/>
   <path fill="var(--mid)" d="M0 30h6v3h9v5h6v4h13v3h7v1h5v2h8v2h7v1h16v2h34v1h5v-1h14v-2h15v1h13v-1h14v-1h5v-1h10v-1h7v-2h8v1h4v1h6v2h7v1h8v-1h7v1h6v1h6v1h18v2h-54v3H0zM277 54v-1h9v-2h9v-1h8v-2h4v-3h6v-1h7v-5h28v2h7v-3h11v-2h11v-2h8v-3h5v-1h10v27H277z"/>

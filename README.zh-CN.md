@@ -1,11 +1,18 @@
 ![ReFeel · 海边的像素天文台](./refeel.svg)
 
-<p align="center">
-  我是 <strong>ReFeel</strong>，在中国农业大学读研。<br>
-  计算机视觉 &nbsp;·&nbsp; 深度学习 &nbsp;·&nbsp; 生物信息学
-</p>
+<picture>
+  <source media="(max-width: 720px) and (prefers-reduced-motion: no-preference)" srcset="./intro/zh-small.svg#play">
+  <source media="(max-width: 720px)" srcset="./intro/zh-small.svg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./intro/zh.svg#play">
+  <img width="100%" src="./intro/zh.svg" alt="我是 ReFeel，在中国农业大学读研。计算机视觉 · 深度学习 · 生物信息学">
+</picture>
 
-<p align="center"><a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong></p>
+<p align="center">
+  <a href="https://github.com/Openmyeyesxz/Image-Renamd_By_AI-OCR_app">Tagtool</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Openmyeyesxz/Image-Renamd_By_AI-OCR">AI-OCR</a>
+  &nbsp;&nbsp; | &nbsp;&nbsp;
+  <a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
+</p>
 
 ## 研究兴趣
 
@@ -32,4 +39,9 @@
 
 ---
 
-[![近一年每日贡献记录](https://raw.githubusercontent.com/Openmyeyesxz/Openmyeyesxz/activity/activity.zh-CN.svg)](https://raw.githubusercontent.com/Openmyeyesxz/Openmyeyesxz/activity/activity.zh-CN.svg)
+<a href="https://raw.githubusercontent.com/Openmyeyesxz/Openmyeyesxz/activity/activity.zh-CN.svg">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Openmyeyesxz/Openmyeyesxz/activity/activity.zh-CN.svg#play">
+    <img src="https://raw.githubusercontent.com/Openmyeyesxz/Openmyeyesxz/activity/activity.zh-CN.svg" alt="近一年每日贡献记录">
+  </picture>
+</a>

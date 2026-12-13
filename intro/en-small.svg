@@ -1,0 +1,178 @@
+<svg id="play" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="456" height="138" viewBox="0 0 228 69" role="img" aria-labelledby="title" shape-rendering="crispEdges">
+  <title id="title">I’m ReFeel, a graduate student at China Agricultural University. Computer vision  ·  Deep learning  ·  Bioinformatics</title>
+  <!-- Typeset with Fusion Pixel 12px Monospaced, 2026.11.10. Copyright (c) 2022 TakWolf. SIL OFL 1.1. https://github.com/TakWolf/fusion-pixel-font -->
+  <style>
+    svg { background:#fff; --ink:#152f51; --field:#2f5676; --accent:#007783 }
+    @media (prefers-color-scheme:dark) { svg { background:#0d1117; --ink:#ebf8ff; --field:#aad2ff; --accent:#68e4ee } }
+    .temporary { opacity:0 }
+    .travel { transform:translateX(var(--distance)) }
+    .reveal,.travel { animation-duration:var(--duration); animation-timing-function:steps(var(--steps),end); animation-delay:var(--delay); animation-fill-mode:both; animation-iteration-count:1 }
+    .reveal { animation-name:uncover }
+    .travel { animation-name:advance }
+    .temporary { animation:show 1ms steps(1) var(--delay) forwards, hide 1ms steps(1) var(--end) forwards }
+    .last { opacity:0; animation:show 1ms steps(1) var(--delay) forwards, blink 1.1s steps(1) var(--end) infinite }
+    @keyframes uncover { from { transform:scaleX(0) } to { transform:scaleX(1) } }
+    @keyframes advance { from { transform:translateX(0) } to { transform:translateX(var(--distance)) } }
+    @keyframes show { from {opacity:0} to {opacity:1} }
+    @keyframes hide { from {opacity:1} to {opacity:0} }
+    @keyframes blink { 0%,100% {opacity:1} 50% {opacity:0} }
+    @media (prefers-reduced-motion:reduce) {
+      svg:not(:target) * { animation:none }
+      svg:not(:target) .last { opacity:1 }
+    }
+  </style>
+  <defs>
+    <path id="g49" d="M0 2h5v1h-5zM2 3h1v1h-1zM2 4h1v1h-1zM2 5h1v1h-1zM2 6h1v1h-1zM2 7h1v1h-1zM2 8h1v1h-1zM0 9h5v1h-5z"/>
+    <path id="g2019" d="M1 1h2v1h-2zM1 2h2v1h-2zM2 3h1v1h-1zM1 4h1v1h-1z"/>
+    <path id="g6d" d="M0 4h2v1h-2zM3 4h1v1h-1zM0 5h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM2 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM4 9h1v1h-1z"/>
+    <path id="g52" d="M0 2h4v1h-4zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h4v1h-4zM0 7h1v1h-1zM3 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM0 9h1v1h-1zM4 9h1v1h-1z"/>
+    <path id="g65" d="M1 4h3v1h-3zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h5v1h-5zM0 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM1 9h3v1h-3z"/>
+    <path id="g46" d="M0 2h5v1h-5zM0 3h1v1h-1zM0 4h1v1h-1zM0 5h4v1h-4zM0 6h1v1h-1zM0 7h1v1h-1zM0 8h1v1h-1zM0 9h1v1h-1z"/>
+    <path id="g6c" d="M0 2h3v1h-3zM2 3h1v1h-1zM2 4h1v1h-1zM2 5h1v1h-1zM2 6h1v1h-1zM2 7h1v1h-1zM2 8h1v1h-1zM3 9h2v1h-2z"/>
+    <path id="g2c" d="M2 9h1v1h-1zM2 10h1v1h-1zM1 11h1v1h-1z"/>
+    <path id="g61" d="M1 4h3v1h-3zM4 5h1v1h-1zM1 6h4v1h-4zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM1 9h4v1h-4z"/>
+    <path id="g67" d="M1 4h4v1h-4zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM1 9h4v1h-4zM4 10h1v1h-1zM1 11h3v1h-3z"/>
+    <path id="g72" d="M0 4h1v1h-1zM2 4h2v1h-2zM0 5h2v1h-2zM4 5h1v1h-1zM0 6h1v1h-1zM0 7h1v1h-1zM0 8h1v1h-1zM0 9h1v1h-1z"/>
+    <path id="g64" d="M4 2h1v1h-1zM4 3h1v1h-1zM1 4h4v1h-4zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM1 9h4v1h-4z"/>
+    <path id="g75" d="M0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM3 8h2v1h-2zM1 9h2v1h-2zM4 9h1v1h-1z"/>
+    <path id="g74" d="M2 2h1v1h-1zM2 3h1v1h-1zM0 4h5v1h-5zM2 5h1v1h-1zM2 6h1v1h-1zM2 7h1v1h-1zM2 8h1v1h-1zM3 9h2v1h-2z"/>
+    <path id="g73" d="M1 4h3v1h-3zM0 5h1v1h-1zM4 5h1v1h-1zM1 6h2v1h-2zM3 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM1 9h3v1h-3z"/>
+    <path id="g6e" d="M0 4h1v1h-1zM2 4h2v1h-2zM0 5h2v1h-2zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM0 9h1v1h-1zM4 9h1v1h-1z"/>
+    <path id="g43" d="M1 2h3v1h-3zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM0 5h1v1h-1zM0 6h1v1h-1zM0 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM1 9h3v1h-3z"/>
+    <path id="g68" d="M0 2h1v1h-1zM0 3h1v1h-1zM0 4h1v1h-1zM2 4h2v1h-2zM0 5h2v1h-2zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM0 9h1v1h-1zM4 9h1v1h-1z"/>
+    <path id="g69" d="M2 2h1v1h-1zM0 4h3v1h-3zM2 5h1v1h-1zM2 6h1v1h-1zM2 7h1v1h-1zM2 8h1v1h-1zM0 9h5v1h-5z"/>
+    <path id="g41" d="M2 2h1v1h-1zM2 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM1 6h3v1h-3zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM0 9h1v1h-1zM4 9h1v1h-1z"/>
+    <path id="g63" d="M1 4h3v1h-3zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM0 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM1 9h3v1h-3z"/>
+    <path id="g55" d="M0 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM1 9h3v1h-3z"/>
+    <path id="g76" d="M0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM1 6h1v1h-1zM3 6h1v1h-1zM1 7h1v1h-1zM3 7h1v1h-1zM2 8h1v1h-1zM2 9h1v1h-1z"/>
+    <path id="g79" d="M0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM1 7h1v1h-1zM3 7h1v1h-1zM1 8h1v1h-1zM3 8h1v1h-1zM2 9h1v1h-1zM2 10h1v1h-1zM0 11h2v1h-2z"/>
+    <path id="g2e" d="M2 9h1v1h-1z"/>
+    <path id="g6f" d="M1 4h3v1h-3zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM1 9h3v1h-3z"/>
+    <path id="g70" d="M0 4h4v1h-4zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM0 9h4v1h-4zM0 10h1v1h-1zM0 11h1v1h-1z"/>
+    <path id="gb7" d="M5 6h2v1h-2zM5 7h2v1h-2z"/>
+    <path id="g44" d="M0 2h4v1h-4zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM0 9h4v1h-4z"/>
+    <path id="g42" d="M0 2h4v1h-4zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h4v1h-4zM0 6h1v1h-1zM4 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM0 9h4v1h-4z"/>
+    <path id="g66" d="M3 2h2v1h-2zM2 3h1v1h-1zM0 4h5v1h-5zM2 5h1v1h-1zM2 6h1v1h-1zM2 7h1v1h-1zM2 8h1v1h-1zM2 9h1v1h-1z"/>
+  </defs>
+  <g transform="translate(24 2)" style="--delay:100ms;--duration:947ms;--end:1047ms;--steps:30;--distance:180px" fill="var(--ink)">
+    <clipPath id="row0"><rect class="reveal" width="180" height="13"/></clipPath>
+    <g clip-path="url(#row0)">
+      <use xlink:href="#g49" x="0"/>
+      <use xlink:href="#g2019" x="6"/>
+      <use xlink:href="#g6d" x="12"/>
+      <use xlink:href="#g52" x="24" fill="var(--accent)"/>
+      <use xlink:href="#g65" x="30" fill="var(--accent)"/>
+      <use xlink:href="#g46" x="36" fill="var(--accent)"/>
+      <use xlink:href="#g65" x="42" fill="var(--accent)"/>
+      <use xlink:href="#g65" x="48" fill="var(--accent)"/>
+      <use xlink:href="#g6c" x="54" fill="var(--accent)"/>
+      <use xlink:href="#g2c" x="60"/>
+      <use xlink:href="#g61" x="72"/>
+      <use xlink:href="#g67" x="84"/>
+      <use xlink:href="#g72" x="90"/>
+      <use xlink:href="#g61" x="96"/>
+      <use xlink:href="#g64" x="102"/>
+      <use xlink:href="#g75" x="108"/>
+      <use xlink:href="#g61" x="114"/>
+      <use xlink:href="#g74" x="120"/>
+      <use xlink:href="#g65" x="126"/>
+      <use xlink:href="#g73" x="138"/>
+      <use xlink:href="#g74" x="144"/>
+      <use xlink:href="#g75" x="150"/>
+      <use xlink:href="#g64" x="156"/>
+      <use xlink:href="#g65" x="162"/>
+      <use xlink:href="#g6e" x="168"/>
+      <use xlink:href="#g74" x="174"/>
+    </g>
+    <g class="cursor temporary"><path class="travel" fill="var(--accent)" d="M0 11h5v1H0z"/></g>
+  </g>
+  <g transform="translate(15 18)" style="--delay:1077ms;--duration:1042ms;--end:2119ms;--steps:33;--distance:198px" fill="var(--ink)">
+    <clipPath id="row1"><rect class="reveal" width="198" height="13"/></clipPath>
+    <g clip-path="url(#row1)">
+      <use xlink:href="#g61" x="0"/>
+      <use xlink:href="#g74" x="6"/>
+      <use xlink:href="#g43" x="18"/>
+      <use xlink:href="#g68" x="24"/>
+      <use xlink:href="#g69" x="30"/>
+      <use xlink:href="#g6e" x="36"/>
+      <use xlink:href="#g61" x="42"/>
+      <use xlink:href="#g41" x="54"/>
+      <use xlink:href="#g67" x="60"/>
+      <use xlink:href="#g72" x="66"/>
+      <use xlink:href="#g69" x="72"/>
+      <use xlink:href="#g63" x="78"/>
+      <use xlink:href="#g75" x="84"/>
+      <use xlink:href="#g6c" x="90"/>
+      <use xlink:href="#g74" x="96"/>
+      <use xlink:href="#g75" x="102"/>
+      <use xlink:href="#g72" x="108"/>
+      <use xlink:href="#g61" x="114"/>
+      <use xlink:href="#g6c" x="120"/>
+      <use xlink:href="#g55" x="132"/>
+      <use xlink:href="#g6e" x="138"/>
+      <use xlink:href="#g69" x="144"/>
+      <use xlink:href="#g76" x="150"/>
+      <use xlink:href="#g65" x="156"/>
+      <use xlink:href="#g72" x="162"/>
+      <use xlink:href="#g73" x="168"/>
+      <use xlink:href="#g69" x="174"/>
+      <use xlink:href="#g74" x="180"/>
+      <use xlink:href="#g79" x="186"/>
+      <use xlink:href="#g2e" x="192"/>
+    </g>
+    <g class="cursor temporary"><path class="travel" fill="var(--accent)" d="M0 11h5v1H0z"/></g>
+  </g>
+  <g transform="translate(18 36)" style="--delay:2254ms;--duration:979ms;--end:3233ms;--steps:32;--distance:192px" fill="var(--field)">
+    <clipPath id="row2"><rect class="reveal" width="192" height="13"/></clipPath>
+    <g clip-path="url(#row2)">
+      <use xlink:href="#g43" x="0"/>
+      <use xlink:href="#g6f" x="6"/>
+      <use xlink:href="#g6d" x="12"/>
+      <use xlink:href="#g70" x="18"/>
+      <use xlink:href="#g75" x="24"/>
+      <use xlink:href="#g74" x="30"/>
+      <use xlink:href="#g65" x="36"/>
+      <use xlink:href="#g72" x="42"/>
+      <use xlink:href="#g76" x="54"/>
+      <use xlink:href="#g69" x="60"/>
+      <use xlink:href="#g73" x="66"/>
+      <use xlink:href="#g69" x="72"/>
+      <use xlink:href="#g6f" x="78"/>
+      <use xlink:href="#g6e" x="84"/>
+      <use xlink:href="#gb7" x="96"/>
+      <use xlink:href="#g44" x="114"/>
+      <use xlink:href="#g65" x="120"/>
+      <use xlink:href="#g65" x="126"/>
+      <use xlink:href="#g70" x="132"/>
+      <use xlink:href="#g6c" x="144"/>
+      <use xlink:href="#g65" x="150"/>
+      <use xlink:href="#g61" x="156"/>
+      <use xlink:href="#g72" x="162"/>
+      <use xlink:href="#g6e" x="168"/>
+      <use xlink:href="#g69" x="174"/>
+      <use xlink:href="#g6e" x="180"/>
+      <use xlink:href="#g67" x="186"/>
+    </g>
+    <g class="cursor temporary"><path class="travel" fill="var(--accent)" d="M0 11h5v1H0z"/></g>
+  </g>
+  <g transform="translate(72 52)" style="--delay:3263ms;--duration:442ms;--end:3705ms;--steps:14;--distance:84px" fill="var(--field)">
+    <clipPath id="row3"><rect class="reveal" width="84" height="13"/></clipPath>
+    <g clip-path="url(#row3)">
+      <use xlink:href="#g42" x="0"/>
+      <use xlink:href="#g69" x="6"/>
+      <use xlink:href="#g6f" x="12"/>
+      <use xlink:href="#g69" x="18"/>
+      <use xlink:href="#g6e" x="24"/>
+      <use xlink:href="#g66" x="30"/>
+      <use xlink:href="#g6f" x="36"/>
+      <use xlink:href="#g72" x="42"/>
+      <use xlink:href="#g6d" x="48"/>
+      <use xlink:href="#g61" x="54"/>
+      <use xlink:href="#g74" x="60"/>
+      <use xlink:href="#g69" x="66"/>
+      <use xlink:href="#g63" x="72"/>
+      <use xlink:href="#g73" x="78"/>
+    </g>
+    <g class="cursor last"><path class="travel" fill="var(--accent)" d="M0 11h5v1H0z"/></g>
+  </g>
+</svg>
