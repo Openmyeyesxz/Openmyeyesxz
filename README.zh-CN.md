@@ -9,11 +9,18 @@
 
 ## 研究兴趣
 
-<img src="./dna.svg" width="36" height="30" align="middle" alt=""> &nbsp;**生命科学**<br>
-转录组网络解析 · 功能基因挖掘 · 复杂性状解析 · 植物表型组学
+<img src="./dna.svg" width="36" height="30" align="middle" alt=""> &nbsp;**生命科学**
 
-<img src="./terminal.svg" width="36" height="30" align="middle" alt=""> &nbsp;**计算机科学**<br>
-图像分割任务 · 目标检测 · 扩散模型架构研究
+- 转录组网络解析
+- 功能基因挖掘
+- 复杂性状解析
+- 植物表型组学
+
+<img src="./terminal.svg" width="36" height="30" align="middle" alt=""> &nbsp;**计算机科学**
+
+- 图像分割任务
+- 目标检测
+- 扩散模型架构研究
 
 ## 仓库工作
 

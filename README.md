@@ -9,11 +9,18 @@
 
 ## Research interests
 
-<img src="./dna.svg" width="36" height="30" align="middle" alt=""> &nbsp;**Life sciences**<br>
-Transcriptomic network analysis · Functional gene discovery · Complex trait dissection · Plant phenomics
+<img src="./dna.svg" width="36" height="30" align="middle" alt=""> &nbsp;**Life sciences**
 
-<img src="./terminal.svg" width="36" height="30" align="middle" alt=""> &nbsp;**Computer science**<br>
-Image segmentation · Object detection · Diffusion model architectures
+- Transcriptomic network analysis
+- Functional gene discovery
+- Complex trait dissection
+- Plant phenomics
+
+<img src="./terminal.svg" width="36" height="30" align="middle" alt=""> &nbsp;**Computer science**
+
+- Image segmentation
+- Object detection
+- Diffusion model architectures
 
 ## Work on GitHub
 
