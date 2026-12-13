@@ -1,0 +1,49 @@
+name: Refresh contribution calendar
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-activity
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the calendar renderer
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: source
+          persist-credentials: false
+
+      - name: Check out the published images
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: activity
+          path: images
+
+      - name: Render the public calendar
+        working-directory: images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 ../source/.github/scripts/render_activity.py "${{ github.repository_owner }}"
+
+      - name: Publish changed calendars
+        working-directory: images
+        run: |
+          git add activity.svg activity.zh-CN.svg
+          if git diff --cached --quiet; then
+            echo "Calendar is up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh contribution calendar"
+          git push origin HEAD:activity

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="900" height="225" role="img" aria-labelledby="title">
+  <title id="title">$title · $summary · $period</title>
+  <style>
+    svg {
+      --ink:#152f51; --muted:#476080; --grid:#e3edf7; --fur:#3777bc; --face:#143765;
+      --c1:#86bdf3; --c2:#418ad5; --c3:#1464b3; --c4:#133f77; --star:#048c9e;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --ink:#e0f1ff; --muted:#a1b9d6; --grid:#17273c; --fur:#79b0f1; --face:#243d70;
+        --c1:#417bc3; --c2:#65abf9; --c3:#4dd6e4; --c4:#a0f4f6; --star:#7ce5ef;
+      }
+    }
+    text { fill:var(--muted); font:15px "Segoe UI","Microsoft YaHei",sans-serif }
+    .heading { font-size:22px; font-weight:600; fill:var(--ink) }
+    rect { width:12px; height:12px; rx:2px; ry:2px }
+    .d0 { fill:var(--grid) }
+    .d1 { fill:var(--c1) }
+    .d2 { fill:var(--c2) }
+    .d3 { fill:var(--c3) }
+    .d4 { fill:var(--c4) }
+    .cat { transform:translate(470px,4px) }
+    .walking { opacity:0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .cat { animation:stroll 20s infinite }
+      .walking { animation:move 20s steps(1) infinite }
+      .resting { animation:rest 20s steps(1) infinite }
+      .paws { animation:stride .5s steps(1) infinite }
+      .eyes { animation:blink 6s infinite }
+      .stars { animation:twinkle 4s steps(4) infinite }
+      @keyframes stroll {
+        0%,12% { transform:translate(382px,4px); animation-timing-function:steps(48) }
+        42%,50% { transform:translate(574px,4px) }
+        50.01%,58% { transform:translate(614px,4px) scaleX(-1); animation-timing-function:steps(48) }
+        88%,99.99% { transform:translate(422px,4px) scaleX(-1) }
+        100% { transform:translate(382px,4px) }
+      }
+      @keyframes move { 0%,42%,88%,100% { opacity:0 } 12%,58% { opacity:1 } }
+      @keyframes rest { 0%,42%,88%,100% { opacity:1 } 12%,58% { opacity:0 } }
+      @keyframes stride { 0%,100% { transform:none } 50% { transform:translateX(2px) } }
+      @keyframes blink { 0%,81%,85%,100% { opacity:1 } 82%,84% { opacity:0 } }
+      @keyframes twinkle { 0%,100% { opacity:1 } 50% { opacity:.4 } }
+    }
+    @media (max-width:540px) {
+      .heading { font-size:29px }
+      .month,.period,.weekday { display:none }
+      .quarter,.count { font-size:22px }
+      .cat { animation:none; transform:translate(815px,0) scale(1.2) }
+      .walking,.resting { animation:none }
+      .stars { display:none }
+    }
+  </style>
+  <text class="heading" x="8" y="32">$title</text>
+  <text class="period" x="880" y="31" text-anchor="end">$period</text>
+  <g shape-rendering="crispEdges">
+    <path class="stars" fill="var(--star)" d="M354 17h2v4h4v2h-4v4h-2v-4h-4v-2h4zM628 9h2v4h4v2h-4v4h-2v-4h-4v-2h4zM641 24h3v3h-3z"/>
+    <g class="cat" fill="var(--fur)">
+      <g transform="scale(2)">
+        <path d="M3 14V9h2V8h5V2h1v1h1v1h4V3h1V2h1v7h1v3h-2v2zM3 12H1v-2H0V6h2v4h2z"/>
+        <path fill="var(--face)" d="M11 7h7v4h-7zM5 8h1v2H5zM8 8h1v2H8z"/>
+        <path class="eyes" fill="#fff0a8" d="M12 8h1v2h-1zM16 8h1v2h-1z"/>
+        <path class="resting" d="M4 13h2v3H4zM14 13h2v3h-2z"/>
+        <g class="walking"><path class="paws" d="M3 13h2v3H3zM13 13h2v3h-2z"/></g>
+      </g>
+    </g>
+  </g>
+  $months
+  <g class="weekday">
+    <text x="8" y="105">$mon</text><text x="8" y="136">$wed</text><text x="8" y="167">$fri</text>
+  </g>
+  <g>$cells</g>
+  <text x="8" y="211" class="count">$summary</text>
+  <g class="legend" transform="translate(588 199)">
+    <rect class="d0"/><text class="count" x="19" y="12">0</text>
+    <rect x="64" class="d1"/><text class="count" x="83" y="12">1</text>
+    <rect x="128" class="d2"/><text class="count" x="147" y="12">2</text>
+    <rect x="192" class="d3"/><text class="count" x="211" y="12">3</text>
+    <rect x="256" class="d4"/><text class="count" x="275" y="12">4+</text>
+  </g>
+</svg>
