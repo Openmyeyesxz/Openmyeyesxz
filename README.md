@@ -1,16 +1,16 @@
-![ReFeel — a pixel observatory overlooking the sea](./refeel.svg)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./refeel.svg#play">
+  <img width="100%" src="./refeel.svg" alt="ReFeel — a pixel observatory overlooking the sea">
+</picture>
 
 <picture>
   <source media="(max-width: 720px) and (prefers-reduced-motion: no-preference)" srcset="./intro/en-small.svg#play">
   <source media="(max-width: 720px)" srcset="./intro/en-small.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./intro/en.svg#play">
-  <img width="100%" src="./intro/en.svg" alt="I’m ReFeel, a graduate student at China Agricultural University. Computer vision · Deep learning · Bioinformatics">
+  <img width="100%" src="./intro/en.svg" alt="I’m a graduate student interested in bioinformatics and computer vision. Computer vision · Deep learning · Bioinformatics">
 </picture>
 
 <p align="center">
-  <a href="https://github.com/Openmyeyesxz/Image-Renamd_By_AI-OCR_app">Tagtool</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Openmyeyesxz/Image-Renamd_By_AI-OCR">AI-OCR</a>
-  &nbsp;&nbsp; | &nbsp;&nbsp;
   <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
 </p>
 

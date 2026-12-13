@@ -1,16 +1,16 @@
-![ReFeel · 海边的像素天文台](./refeel.svg)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./refeel.svg#play">
+  <img width="100%" src="./refeel.svg" alt="ReFeel · 海边的像素天文台">
+</picture>
 
 <picture>
   <source media="(max-width: 720px) and (prefers-reduced-motion: no-preference)" srcset="./intro/zh-small.svg#play">
   <source media="(max-width: 720px)" srcset="./intro/zh-small.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./intro/zh.svg#play">
-  <img width="100%" src="./intro/zh.svg" alt="我是 ReFeel，在中国农业大学读研。计算机视觉 · 深度学习 · 生物信息学">
+  <img width="100%" src="./intro/zh.svg" alt="我是对生物信息学与计算机视觉感兴趣的一名研究生。计算机视觉 · 深度学习 · 生物信息学">
 </picture>
 
 <p align="center">
-  <a href="https://github.com/Openmyeyesxz/Image-Renamd_By_AI-OCR_app">Tagtool</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Openmyeyesxz/Image-Renamd_By_AI-OCR">AI-OCR</a>
-  &nbsp;&nbsp; | &nbsp;&nbsp;
   <a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
 </p>
 
