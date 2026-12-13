@@ -9,17 +9,19 @@
     .reveal,.travel { animation-duration:var(--duration); animation-timing-function:steps(var(--steps),end); animation-delay:var(--delay); animation-fill-mode:both; animation-iteration-count:1 }
     .reveal { animation-name:uncover }
     .travel { animation-name:advance }
-    .temporary { animation:show 1ms steps(1) var(--delay) forwards, hide 1ms steps(1) var(--end) forwards }
-    .last { opacity:0; animation:show 1ms steps(1) var(--delay) forwards, blink 1.1s steps(1) var(--end) infinite }
+    .temporary { animation:typing var(--duration) steps(1,end) var(--delay) }
+    .last { opacity:0; animation:typing var(--duration) steps(1,end) var(--delay), blink 1.1s steps(1) var(--end) infinite }
     @keyframes uncover { from { transform:scaleX(0) } to { transform:scaleX(1) } }
     @keyframes advance { from { transform:translateX(0) } to { transform:translateX(var(--distance)) } }
-    @keyframes show { from {opacity:0} to {opacity:1} }
-    @keyframes hide { from {opacity:1} to {opacity:0} }
+    @keyframes typing { from {opacity:1} to {opacity:0} }
     @keyframes blink { 0%,100% {opacity:1} 50% {opacity:0} }
     @media (prefers-reduced-motion:reduce) {
       svg:not(:target) * { animation:none }
       svg:not(:target) .last { opacity:1 }
     }
+    /* 逐字对齐汉字全角与英文半角。 */
+    .line0 .travel,.line0 .reveal { animation-timing-function:linear(0.000000 0% 5%, 0.060606 5% 10%, 0.121212 10% 15%, 0.151515 15% 20%, 0.181818 20% 25%, 0.212121 25% 30%, 0.242424 30% 35%, 0.272727 35% 40%, 0.303030 40% 45%, 0.333333 45% 50%, 0.393939 50% 55%, 0.454545 55% 60%, 0.515152 60% 65%, 0.575758 65% 70%, 0.636364 70% 75%, 0.696970 75% 80%, 0.757576 80% 85%, 0.818182 85% 90%, 0.878788 90% 95%, 0.939394 95% 100%, 1 100%) }
+    .line1 .travel,.line1 .reveal { animation-timing-function:linear(0.000000 0% 5%, 0.055556 5% 10%, 0.111111 10% 15%, 0.166667 15% 20%, 0.222222 20% 25%, 0.277778 25% 30%, 0.305556 30% 35%, 0.361111 35% 40%, 0.388889 40% 45%, 0.444444 45% 50%, 0.500000 50% 55%, 0.555556 55% 60%, 0.611111 60% 65%, 0.638889 65% 70%, 0.694444 70% 75%, 0.722222 75% 80%, 0.777778 80% 85%, 0.833333 85% 90%, 0.888889 90% 95%, 0.944444 95% 100%, 1 100%) }
   </style>
   <defs>
     <path id="g6211" d="M3 1h2v1h-2zM7 1h1v1h-1zM9 1h1v1h-1zM0 2h3v1h-3zM7 2h1v1h-1zM10 2h1v1h-1zM2 3h1v1h-1zM7 3h1v1h-1zM0 4h11v1h-11zM2 5h1v1h-1zM7 5h1v1h-1zM2 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM2 7h3v1h-3zM7 7h1v1h-1zM9 7h1v1h-1zM0 8h3v1h-3zM8 8h1v1h-1zM2 9h1v1h-1zM8 9h1v1h-1zM10 9h1v1h-1zM2 10h1v1h-1zM7 10h1v1h-1zM9 10h2v1h-2zM1 11h2v1h-2zM6 11h1v1h-1zM10 11h1v1h-1z"/>
@@ -53,7 +55,7 @@
     <path id="g4fe1" d="M2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM3 3h8v1h-8zM1 4h1v1h-1zM0 5h2v1h-2zM4 5h6v1h-6zM1 6h1v1h-1zM1 7h1v1h-1zM4 7h6v1h-6zM1 8h1v1h-1zM1 9h1v1h-1zM4 9h6v1h-6zM1 10h1v1h-1zM4 10h1v1h-1zM9 10h1v1h-1zM1 11h1v1h-1zM4 11h6v1h-6z"/>
     <path id="g606f" d="M4 1h1v1h-1zM2 2h7v1h-7zM2 3h1v1h-1zM8 3h1v1h-1zM2 4h7v1h-7zM2 5h1v1h-1zM8 5h1v1h-1zM2 6h7v1h-7zM2 7h1v1h-1zM8 7h1v1h-1zM2 8h7v1h-7zM1 9h1v1h-1zM3 9h1v1h-1zM5 9h1v1h-1zM9 9h1v1h-1zM1 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM0 11h1v1h-1zM4 11h5v1h-5zM10 11h1v1h-1z"/>
   </defs>
-  <g transform="translate(79 2)" style="--delay:100ms;--duration:1385ms;--end:1485ms;--steps:33;--distance:198px" fill="var(--ink)">
+  <g class="line0" transform="translate(79 2)" style="--delay:100ms;--duration:1385ms;--end:1485ms;--steps:33;--distance:198px" fill="var(--ink)">
     <clipPath id="row0"><rect class="reveal" width="198" height="13"/></clipPath>
     <g clip-path="url(#row0)">
       <use xlink:href="#g6211" x="0"/>
@@ -78,7 +80,7 @@
     </g>
     <g class="cursor temporary"><path class="travel" fill="var(--accent)" d="M0 11h5v1H0z"/></g>
   </g>
-  <g transform="translate(70 20)" style="--delay:1620ms;--duration:1385ms;--end:3005ms;--steps:18;--distance:216px" fill="var(--field)">
+  <g class="line1" transform="translate(70 20)" style="--delay:1620ms;--duration:1385ms;--end:3005ms;--steps:18;--distance:216px" fill="var(--field)">
     <clipPath id="row1"><rect class="reveal" width="216" height="13"/></clipPath>
     <g clip-path="url(#row1)">
       <use xlink:href="#g8ba1" x="0"/>

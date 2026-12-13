@@ -9,12 +9,11 @@
     .reveal,.travel { animation-duration:var(--duration); animation-timing-function:steps(var(--steps),end); animation-delay:var(--delay); animation-fill-mode:both; animation-iteration-count:1 }
     .reveal { animation-name:uncover }
     .travel { animation-name:advance }
-    .temporary { animation:show 1ms steps(1) var(--delay) forwards, hide 1ms steps(1) var(--end) forwards }
-    .last { opacity:0; animation:show 1ms steps(1) var(--delay) forwards, blink 1.1s steps(1) var(--end) infinite }
+    .temporary { animation:typing var(--duration) steps(1,end) var(--delay) }
+    .last { opacity:0; animation:typing var(--duration) steps(1,end) var(--delay), blink 1.1s steps(1) var(--end) infinite }
     @keyframes uncover { from { transform:scaleX(0) } to { transform:scaleX(1) } }
     @keyframes advance { from { transform:translateX(0) } to { transform:translateX(var(--distance)) } }
-    @keyframes show { from {opacity:0} to {opacity:1} }
-    @keyframes hide { from {opacity:1} to {opacity:0} }
+    @keyframes typing { from {opacity:1} to {opacity:0} }
     @keyframes blink { 0%,100% {opacity:1} 50% {opacity:0} }
     @media (prefers-reduced-motion:reduce) {
       svg:not(:target) * { animation:none }
