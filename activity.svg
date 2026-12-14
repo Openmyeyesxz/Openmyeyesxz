@@ -1,5 +1,5 @@
 <svg id="play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 251" width="900" height="251" role="img" aria-labelledby="title">
-  <title id="title">12 contributions in the last year · 7 active days · 14 Dec 2025 – 13 Dec 2026</title>
+  <title id="title">13 contributions in the last year · 7 active days · 14 Dec 2025 – 14 Dec 2026</title>
   <style>
     svg {
       --bg:#fff; --ink:#152f51; --muted:#476080; --grid:#e3edf7; --fur:#3777bc; --face:#143765;
@@ -66,8 +66,8 @@
     }
   </style>
   <path fill="var(--bg)" d="M0 0h900v251H0z"/>
-  <text class="heading" x="8" y="29">12 contributions in the last year</text>
-  <text class="period" x="880" y="28" text-anchor="end">14 Dec 2025 – 13 Dec 2026</text>
+  <text class="heading" x="8" y="29">13 contributions in the last year</text>
+  <text class="period" x="880" y="28" text-anchor="end">14 Dec 2025 – 14 Dec 2026</text>
   <g shape-rendering="crispEdges" aria-hidden="true">
     <g class="cat" fill="var(--fur)">
       <g class="direction">
@@ -487,7 +487,8 @@
 <rect x="852.0" y="140" class="d0"><title>2026-12-10 · 0</title></rect>
 <rect x="852.0" y="155.5" class="d0"><title>2026-12-11 · 0</title></rect>
 <rect x="852.0" y="171" class="d0"><title>2026-12-12 · 0</title></rect>
-<rect x="867.5" y="78" class="d4"><title>2026-12-13 · 6</title></rect>
+<rect x="867.5" y="78" class="d4"><title>2026-12-13 · 7</title></rect>
+<rect x="867.5" y="93.5" class="d0"><title>2026-12-14 · 0</title></rect>
   </g>
   <text x="8" y="237" class="count">7 active days</text>
   <g class="legend" transform="translate(588 225)">
