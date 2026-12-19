@@ -1,5 +1,5 @@
 <svg id="play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 251" width="900" height="251" role="img" aria-labelledby="title">
-  <title id="title">近一年共 13 次贡献 · 7 个活跃日 · 2025.12.14 – 2026.12.18</title>
+  <title id="title">近一年共 13 次贡献 · 7 个活跃日 · 2025.12.14 – 2026.12.19</title>
   <style>
     svg {
       --bg:#fff; --ink:#152f51; --muted:#476080; --grid:#e3edf7; --fur:#3777bc; --face:#143765;
@@ -67,7 +67,7 @@
   </style>
   <path fill="var(--bg)" d="M0 0h900v251H0z"/>
   <text class="heading" x="8" y="29">近一年共 13 次贡献</text>
-  <text class="period" x="880" y="28" text-anchor="end">2025.12.14 – 2026.12.18</text>
+  <text class="period" x="880" y="28" text-anchor="end">2025.12.14 – 2026.12.19</text>
   <g shape-rendering="crispEdges" aria-hidden="true">
     <g class="cat" fill="var(--fur)">
       <g class="direction">
@@ -493,6 +493,7 @@
 <rect x="867.5" y="124.5" class="d0"><title>2026-12-16 · 0</title></rect>
 <rect x="867.5" y="140" class="d0"><title>2026-12-17 · 0</title></rect>
 <rect x="867.5" y="155.5" class="d0"><title>2026-12-18 · 0</title></rect>
+<rect x="867.5" y="171" class="d0"><title>2026-12-19 · 0</title></rect>
   </g>
   <text x="8" y="237" class="count">7 个活跃日</text>
   <g class="legend" transform="translate(588 225)">
