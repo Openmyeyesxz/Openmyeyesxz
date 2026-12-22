@@ -31,6 +31,9 @@
 
 ## Work on GitHub
 
+**[BoltFlow](https://github.com/Openmyeyesxz/BoltFlow)** &nbsp;·&nbsp; Windows desktop app and Linux CLI &nbsp;·&nbsp; [Download v1.0](https://github.com/Openmyeyesxz/BoltFlow/releases/tag/v1.0)<br>
+A lightweight Rust download manager with multiple connections per file, resumable transfers, and batch link imports.
+
 **[Tagtool](https://github.com/Openmyeyesxz/Image-Renamd_By_AI-OCR_app)** &nbsp;·&nbsp; Desktop application<br>
 A PyQt6 app for renaming photos by sample ID, with separate tabs for automated and manual tasks.
 

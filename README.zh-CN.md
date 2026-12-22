@@ -31,6 +31,9 @@
 
 ## 仓库工作
 
+**[BoltFlow](https://github.com/Openmyeyesxz/BoltFlow)** &nbsp;·&nbsp; Windows 桌面端与 Linux 命令行 &nbsp;·&nbsp; [下载 v1.0](https://github.com/Openmyeyesxz/BoltFlow/releases/tag/v1.0)<br>
+用 Rust 开发的轻量下载管理器，支持多连接下载、断点续传和批量导入链接。
+
 **[Tagtool](https://github.com/Openmyeyesxz/Image-Renamd_By_AI-OCR_app)** &nbsp;·&nbsp; 桌面应用开发<br>
 用 PyQt6 开发的照片批量重命名工具，可在独立标签页中自动识别样本编号或手动命名照片。
 
