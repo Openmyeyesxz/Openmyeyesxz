@@ -1,5 +1,5 @@
 <svg id="play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 251" width="900" height="251" role="img" aria-labelledby="title">
-  <title id="title">15 contributions in the last year · 8 active days · 21 Dec 2025 – 24 Dec 2026</title>
+  <title id="title">15 contributions in the last year · 8 active days · 21 Dec 2025 – 25 Dec 2026</title>
   <style>
     svg {
       --bg:#fff; --ink:#152f51; --muted:#476080; --grid:#e3edf7; --fur:#3777bc; --face:#143765;
@@ -67,7 +67,7 @@
   </style>
   <path fill="var(--bg)" d="M0 0h900v251H0z"/>
   <text class="heading" x="8" y="29">15 contributions in the last year</text>
-  <text class="period" x="880" y="28" text-anchor="end">21 Dec 2025 – 24 Dec 2026</text>
+  <text class="period" x="880" y="28" text-anchor="end">21 Dec 2025 – 25 Dec 2026</text>
   <g shape-rendering="crispEdges" aria-hidden="true">
     <g class="cat" fill="var(--fur)">
       <g class="direction">
@@ -492,6 +492,7 @@
 <rect x="867.5" y="109" class="d2"><title>2026-12-22 · 2</title></rect>
 <rect x="867.5" y="124.5" class="d0"><title>2026-12-23 · 0</title></rect>
 <rect x="867.5" y="140" class="d0"><title>2026-12-24 · 0</title></rect>
+<rect x="867.5" y="155.5" class="d0"><title>2026-12-25 · 0</title></rect>
   </g>
   <text x="8" y="237" class="count">8 active days</text>
   <g class="legend" transform="translate(588 225)">
