@@ -31,6 +31,9 @@
 
 ## 仓库工作
 
+**[CV Evolution Atlas](https://github.com/Openmyeyesxz/cv-evolution-atlas/blob/main/README.zh-CN.md)** &nbsp;·&nbsp; 网页应用 &nbsp;·&nbsp; [访问 ↗](https://cv-evolution-atlas.pages.dev/?lang=zh-CN)<br>
+用进化树串起 505 篇计算机视觉论文，追溯模块来源，逐层对照模型结构。
+
 **[BoltFlow](https://github.com/Openmyeyesxz/BoltFlow)** &nbsp;·&nbsp; Windows 桌面端与 Linux 命令行 &nbsp;·&nbsp; [下载 v1.0](https://github.com/Openmyeyesxz/BoltFlow/releases/tag/v1.0)<br>
 用 Rust 开发的轻量下载管理器，支持多连接下载、断点续传和批量导入链接。
 

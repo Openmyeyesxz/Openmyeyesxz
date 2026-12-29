@@ -31,6 +31,9 @@
 
 ## Work on GitHub
 
+**[CV Evolution Atlas](https://github.com/Openmyeyesxz/cv-evolution-atlas)** &nbsp;·&nbsp; Web app &nbsp;·&nbsp; [Open](https://cv-evolution-atlas.pages.dev/?lang=en)<br>
+An interactive map of 505 computer vision papers. Trace a module across models or compare two architectures layer by layer.
+
 **[BoltFlow](https://github.com/Openmyeyesxz/BoltFlow)** &nbsp;·&nbsp; Windows desktop app and Linux CLI &nbsp;·&nbsp; [Download v1.0](https://github.com/Openmyeyesxz/BoltFlow/releases/tag/v1.0)<br>
 A lightweight Rust download manager with multiple connections per file, resumable transfers, and batch link imports.
 
